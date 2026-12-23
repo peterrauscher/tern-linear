@@ -1,5 +1,7 @@
 # Linear for Tern
 
+![Linear for Tern](docs/images/banner.webp)
+
 Your Linear issues as a native board in a [Tern](https://stencil.so/tern) pane: browse, search, triage, comment and create without leaving the terminal.
 
 ![Linear board in a Tern pane, columns by workflow state](docs/images/board.png)
